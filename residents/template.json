@@ -1,0 +1,196 @@
+{
+ "_about": "주민 구성 틀. 처음 쓸 때 title(세션 이름)과 role(하는 일)을 채운 뒤 python3 residents/apply.py residents/template.json 으로 마을 명부에 넣는다. title 이 빈 주민은 건너뛴다. parent 는 상관 주민 이름이고 \"@leader\" 는 leader 가 true 인 주민(대장)을 뜻한다. art 는 web/art 안 캐릭터 그림 이름이다.",
+ "common": "",
+ "residents": [
+  {
+   "title": "",
+   "leader": true,
+   "cwd": "~",
+   "model": "opus",
+   "effort": "high",
+   "art": "",
+   "role": "",
+   "_hint": "대장 세션. 일을 쪼개 부하에게 맡기고 결과를 모아 보고하는 역할을 적어 주세요. art 는 web/art 안 그림 이름(비우면 도트 주민)."
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "ios_main",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "ios_sub1",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "ios_sub2",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "ios_review",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "ios_qa",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "ios_release",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "ios_design",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "obs_android",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "obs_backend",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "obs_front",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "data_inv",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "ext_metrics",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "slack_comm",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "jira_mgr",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "wiki_keeper",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "google_tools",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "researcher",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "artifact_maker",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "figma_designer",
+   "role": ""
+  },
+  {
+   "title": "",
+   "parent": "@leader",
+   "cwd": "~",
+   "model": "sonnet",
+   "effort": "medium",
+   "art": "cleaner",
+   "role": ""
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+data/
+.venv/
+art/.venv/
+art/raw/
+build/
+__pycache__/
+*.pyc
+.DS_Store
+relay/.wrangler/
+relay/.dev.vars
